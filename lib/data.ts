@@ -50,7 +50,7 @@ export const projects: Project[] = [
     description: 'A sustainable packaging and everyday-use alternatives platform for the UAE market. Built with Next.js 16, Payload CMS, and Neon PostgreSQL, featuring a dynamic product catalogue, customized commercial quote request system, and comprehensive admin dashboard.',
     technologies: ['Next.js', 'React 19', 'TypeScript', 'Payload CMS', 'PostgreSQL', 'Neon', 'Tailwind CSS', 'Vercel Blob', 'Sentry', 'GraphQL'],
     category: 'fullstack',
-    imageUrl: '/images/eoroe.jpg',
+    imageUrl: '/images/eoroe_mockup_v2.png',
     liveUrl: 'https://eoroe.ae',
     githubUrl: 'https://github.com/eoroeae/eoroe',
   },
