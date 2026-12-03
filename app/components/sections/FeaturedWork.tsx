@@ -45,7 +45,7 @@ export default function FeaturedWork() {
         </RevealOnScroll>
       </div>
 
-      <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3 lg:items-stretch">
+      <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:items-stretch">
         {(projects || fallbackProjects).map((project, index) => (
           <RevealOnScroll key={project.id} delay={index * 0.15} direction={index % 2 === 0 ? 'left' : 'right'} className="h-full">
             <GlassCard 

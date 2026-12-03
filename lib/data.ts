@@ -44,6 +44,16 @@ export const projects: Project[] = [
     imageUrl: '/images/plant_pot_lap.png',
     liveUrl: 'https://plantpot-store.vercel.app/',
   },
+  {
+    id: '4',
+    title: 'Eoroe',
+    description: 'A sustainable packaging and everyday-use alternatives platform for the UAE market. Built with Next.js 16, Payload CMS, and Neon PostgreSQL, featuring a dynamic product catalogue, customized commercial quote request system, and comprehensive admin dashboard.',
+    technologies: ['Next.js', 'React 19', 'TypeScript', 'Payload CMS', 'PostgreSQL', 'Neon', 'Tailwind CSS', 'Vercel Blob', 'Sentry', 'GraphQL'],
+    category: 'fullstack',
+    imageUrl: '/images/eoroe_mockup.png',
+    liveUrl: 'https://eoroe.ae',
+    githubUrl: 'https://github.com/eoroeae/eoroe',
+  },
   // Add more projects
 ];
 
