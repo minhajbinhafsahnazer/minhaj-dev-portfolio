@@ -50,7 +50,7 @@ export default function FeaturedWork() {
           <RevealOnScroll key={project.id} delay={index * 0.15} direction={index % 2 === 0 ? 'left' : 'right'} className="h-full">
             <GlassCard 
               variant="subtle"
-              className="overflow-hidden group border-zinc-200 dark:border-white/5 glass-card-hover flex flex-col h-full cursor-pointer"
+              className="overflow-hidden group border-zinc-200 dark:border-white/10 glass-card-hover flex flex-col h-full cursor-pointer"
               hover
             >
               {/* Card Click Overlay */}
@@ -65,7 +65,7 @@ export default function FeaturedWork() {
               )}
 
               {/* Project Image/Gradient */}
-              <div className="h-44 w-full relative overflow-hidden bg-zinc-900/50 shrink-0">
+              <div className="h-44 w-full relative overflow-hidden bg-zinc-100 dark:bg-zinc-900 shrink-0">
                 {project.imageUrl ? (
                   <Image
                     src={project.imageUrl}
@@ -108,7 +108,7 @@ export default function FeaturedWork() {
                 {/* Technologies */}
                 <div className="mb-4 flex flex-wrap gap-1.5">
                   {project.technologies.slice(0, 4).map((tech) => (
-                    <span key={tech} className="text-[9px] px-2 py-0.5 rounded-full bg-zinc-900/5 dark:bg-white/5 border border-zinc-200 dark:border-white/5 text-zinc-500 dark:text-zinc-400 transition-all duration-300 hover:bg-blue-500/10 hover:border-blue-500/20 hover:text-blue-600 dark:hover:text-blue-300 hover:-translate-y-0.5 hover:shadow-[0_4px_12px_rgba(59,130,246,0.15)] cursor-default">
+                    <span key={tech} className="text-[9px] px-2 py-0.5 rounded-full bg-zinc-900/5 dark:bg-white/[0.07] border border-zinc-200 dark:border-white/10 text-zinc-600 dark:text-zinc-300 transition-all duration-300 hover:bg-blue-500/10 hover:border-blue-500/20 hover:text-blue-600 dark:hover:text-blue-300 hover:-translate-y-0.5 hover:shadow-[0_4px_12px_rgba(59,130,246,0.15)] cursor-default">
                       {tech}
                     </span>
                   ))}
@@ -131,7 +131,7 @@ export default function FeaturedWork() {
                       href={project.githubUrl} 
                       target="_blank" 
                       rel="noopener noreferrer" 
-                      className="group/link flex items-center gap-1.5 text-[11px] font-medium text-zinc-400 hover:text-zinc-300 transition-colors duration-300 relative z-20"
+                      className="group/link flex items-center gap-1.5 text-[11px] font-medium text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-white transition-colors duration-300 relative z-20"
                     >
                       GitHub 
                       <span className="group-hover/link:translate-x-1 transition-transform duration-300">&rarr;</span>

@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
 
 @layer base {
   :root {
@@ -89,7 +90,6 @@
   
   .glass-subtle {
     background: var(--glass-background);
-    opacity: 0.5;
     backdrop-filter: blur(8px) saturate(110%);
     -webkit-backdrop-filter: blur(8px) saturate(110%);
     border: 1px solid var(--glass-border);
@@ -224,18 +224,7 @@ body {
   line-height: 1.7;
 }
 
-/* Noise texture overlay */
-.noise-overlay::before {
-  content: '';
-  position: fixed;
-  inset: 0;
-  z-index: 9998;
-  pointer-events: none;
-  opacity: 0.035;
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='1'/%3E%3C/svg%3E");
-  background-repeat: repeat;
-  background-size: 256px 256px;
-}
+/* Noise texture overlay disabled for crisp, haze-free rendering */
 
 /* Mesh gradient background */
 .mesh-gradient {
@@ -428,15 +417,15 @@ html.light .intro-loader-container .intro-loader-letter {
 }
 
 
-/* Glassmorphism utilities → white cards in light mode */
+/* Glassmorphism utilities → crisp white cards in light mode */
 html.light .glass-ultra,
 html.light .glass-strong,
 html.light .glass,
 html.light .glass-subtle {
-  background: rgba(255, 255, 255, 0.75) !important;
+  background: rgba(255, 255, 255, 0.92) !important;
   backdrop-filter: blur(20px) saturate(160%);
   -webkit-backdrop-filter: blur(20px) saturate(160%);
-  border-color: rgba(0, 0, 0, 0.07) !important;
+  border-color: rgba(0, 0, 0, 0.08) !important;
   box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06), 0 4px 16px rgba(0, 0, 0, 0.04) !important;
 }
 
@@ -475,10 +464,7 @@ html.light .mesh-gradient::before {
     radial-gradient(ellipse at 70% 60%, rgba(168, 85, 247, 0.06) 0%, transparent 50%) !important;
 }
 
-/* Noise overlay — reduce in light mode */
-html.light .noise-overlay::before {
-  opacity: 0.015 !important;
-}
+/* Noise overlay disabled */
 
 /* Nav inner pill when scrolled — white glass */
 html.light nav [class*="bg-black"] {
