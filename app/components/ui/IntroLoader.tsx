@@ -18,10 +18,10 @@ export default function IntroLoader({ onComplete }: IntroLoaderProps) {
     }, 600);
   }, [onComplete]);
 
-  // Smooth, fast, elegant progress (~1.8s)
+  // Smooth, fast, elegant progress (~1s)
   useEffect(() => {
     const startTime = performance.now();
-    const duration = 5000;
+    const duration = 1000;
     let animationFrameId: number;
 
     const tick = (now: number) => {

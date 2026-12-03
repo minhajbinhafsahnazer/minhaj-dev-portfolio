@@ -41,7 +41,7 @@ export const projects: Project[] = [
     description: 'An e-commerce platform designed for selling designer carpets and home essentials. Features a modern storefront and a seamless shopping experience.',
     technologies: ['Next.js', 'TypeScript', 'Chart.js', 'Django', 'Redis', 'AWS', 'chat bot'],
     category: 'fullstack',
-    imageUrl: '/images/plant_pot_lap.png',
+    imageUrl: '/images/plant_pot_mockup.png',
     liveUrl: 'https://plantpot-store.vercel.app/',
   },
   {
@@ -50,7 +50,7 @@ export const projects: Project[] = [
     description: 'A sustainable packaging and everyday-use alternatives platform for the UAE market. Built with Next.js 16, Payload CMS, and Neon PostgreSQL, featuring a dynamic product catalogue, customized commercial quote request system, and comprehensive admin dashboard.',
     technologies: ['Next.js', 'React 19', 'TypeScript', 'Payload CMS', 'PostgreSQL', 'Neon', 'Tailwind CSS', 'Vercel Blob', 'Sentry', 'GraphQL'],
     category: 'fullstack',
-    imageUrl: '/images/eoroe_mockup.png',
+    imageUrl: '/images/eoroe.jpg',
     liveUrl: 'https://eoroe.ae',
     githubUrl: 'https://github.com/eoroeae/eoroe',
   },
